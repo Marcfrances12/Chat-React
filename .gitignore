@@ -1,0 +1,17 @@
+# Dependencias y compilados
+node_modules/
+dist/
+
+# Configuración con secretos (usa server/.env.example como plantilla)
+.env
+.env.*
+!.env.example
+
+# Imágenes subidas por los usuarios
+server/uploads/
+
+# Herramientas locales
+.claude/
+*.log
+.DS_Store
+Thumbs.db
